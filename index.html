@@ -23,7 +23,44 @@
 
     <main>
       <section class="grid">
+        <div class="tile activity">
+  <div class="tile-head">
+    <h3>GitHub activity</h3>
+    <span class="tag">live · sample data</span>
+  </div>
+  <div id="heatmap" class="heatmap"></div>
+  <div class="stats">
+    <span><b>[N]</b> contributions this year</span>
+    <span><b>[N]</b> public repos</span>
+    <span><b>[N]</b> day streak</span>
+  </div>
+</div>
 
+<div class="tile leetcode">
+  <div class="tile-head">
+    <h3>LeetCode</h3>
+    <span class="tag">live · sample</span>
+  </div>
+  <div class="donut-row">
+    <svg width="132" height="132" viewBox="0 0 132 132" aria-hidden="true">
+      <g transform="rotate(-90 66 66)" fill="none" stroke-width="14">
+        <circle cx="66" cy="66" r="54" stroke="#1a1a26" />
+        <circle cx="66" cy="66" r="54" stroke="#5eead4" stroke-dasharray="150 339" stroke-dashoffset="0" />
+        <circle cx="66" cy="66" r="54" stroke="#8b7cff" stroke-dasharray="110 339" stroke-dashoffset="-155" />
+        <circle cx="66" cy="66" r="54" stroke="#f0789a" stroke-dasharray="34 339" stroke-dashoffset="-270" />
+      </g>
+    </svg>
+    <div>
+      <span class="big-num">[N]</span>
+      <p class="muted">problems solved</p>
+    </div>
+  </div>
+  <ul class="legend">
+    <li><span class="swatch easy"></span>Easy <b>[N]</b></li>
+    <li><span class="swatch medium"></span>Medium <b>[N]</b></li>
+    <li><span class="swatch hard"></span>Hard <b>[N]</b></li>
+  </ul>
+</div>
         <div class="tile hero">
           <p class="status"><span class="dot"></span>open to work · Kerala, India</p>
           <div>
