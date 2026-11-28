@@ -1,0 +1,76 @@
+{
+  "projects": [
+    {
+      "name": "rag-banking-assistant",
+      "title": "Banking RAG Assistant",
+      "description": "Secure document Q&A for KYC validation, fund-transfer policies and compliance queries.",
+      "url": "https://github.com/Rijin-shaji/rag-banking-assistant",
+      "homepage": "https://lazerai-rag-banking-assistant.hf.space/",
+      "language": "Python",
+      "category": "RAG",
+      "flagship": true,
+      "topics": ["python", "faiss", "sentence-transformers", "groq", "llama"],
+      "pushed": "2026-08-22T10:00:00Z"
+    },
+    {
+      "name": "AI-Powered-Job-Matching-Platform-LLM-Based-Application",
+      "title": "AI Job Matching Platform",
+      "description": "Semantic resume-to-job matching with FastAPI, MySQL and relevance ranking.",
+      "url": "https://github.com/Rijin-shaji/AI-Powered-Job-Matching-Platform-LLM-Based-Application",
+      "homepage": "",
+      "language": "Python",
+      "category": "RAG",
+      "flagship": true,
+      "topics": ["python", "fastapi", "mysql", "faiss", "groq"],
+      "pushed": "2026-07-10T10:00:00Z"
+    },
+    {
+      "name": "Facial-Expression-Identifier",
+      "title": "Facial Expression Recognition",
+      "description": "Real-time emotion classification on camera feeds using MobileNetV2 transfer learning.",
+      "url": "https://github.com/Rijin-shaji/Facial-Expression-Identifier",
+      "homepage": "",
+      "language": "Python",
+      "category": "Vision",
+      "flagship": true,
+      "topics": ["python", "tensorflow", "opencv"],
+      "pushed": "2026-05-02T10:00:00Z"
+    },
+    {
+      "name": "leaf-disease-cnn-",
+      "title": "Leaf Disease Detection",
+      "description": "CNN that separates healthy from infected crop leaves for early disease detection.",
+      "url": "https://github.com/Rijin-shaji/leaf-disease-cnn-",
+      "homepage": "",
+      "language": "Python",
+      "category": "Vision",
+      "flagship": false,
+      "topics": ["python", "tensorflow", "keras", "opencv"],
+      "pushed": "2026-03-14T10:00:00Z"
+    },
+    {
+      "name": "handwritten-digit-spot-detection",
+      "title": "Handwritten Digit Recognition",
+      "description": "Draw a digit on a canvas and get a live CNN prediction with confidence scores.",
+      "url": "https://github.com/Rijin-shaji/handwritten-digit-spot-detection",
+      "homepage": "",
+      "language": "Python",
+      "category": "Vision",
+      "flagship": false,
+      "topics": ["python", "tensorflow", "keras"],
+      "pushed": "2026-02-20T10:00:00Z"
+    },
+    {
+      "name": "iris-cnn-image",
+      "title": "Iris Flower Classifier",
+      "description": "End-to-end CNN pipeline that classifies Iris flower images with confidence scores.",
+      "url": "https://github.com/Rijin-shaji/iris-cnn-image",
+      "homepage": "",
+      "language": "Python",
+      "category": "Vision",
+      "flagship": false,
+      "topics": ["python", "tensorflow", "keras", "opencv"],
+      "pushed": "2026-01-18T10:00:00Z"
+    }
+  ]
+}

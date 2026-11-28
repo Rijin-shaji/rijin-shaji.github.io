@@ -4,18 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rijin Shaji | AI Engineer</title>
+  <meta name="description" content="Rijin Shaji, AI Engineer building agentic RAG systems. Projects, GitHub activity and LeetCode stats, updated automatically." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
-<body>
+<body data-page="home">
   <div class="container">
 
     <header class="nav">
       <a href="index.html" class="logo">rijin<span>/</span>shaji</a>
       <nav>
-        <a href="index.html">Home</a>
+        <a href="index.html" class="active">Home</a>
         <a href="projects.html">Projects</a>
         <a href="#contact" class="pill">Hire me</a>
       </nav>
@@ -23,62 +24,126 @@
 
     <main>
       <section class="grid">
-        <div class="tile activity">
-  <div class="tile-head">
-    <h3>GitHub activity</h3>
-    <span class="tag">live · sample data</span>
-  </div>
-  <div id="heatmap" class="heatmap"></div>
-  <div class="stats">
-    <span><b>[N]</b> contributions this year</span>
-    <span><b>[N]</b> public repos</span>
-    <span><b>[N]</b> day streak</span>
-  </div>
-</div>
 
-<div class="tile leetcode">
-  <div class="tile-head">
-    <h3>LeetCode</h3>
-    <span class="tag">live · sample</span>
-  </div>
-  <div class="donut-row">
-    <svg width="132" height="132" viewBox="0 0 132 132" aria-hidden="true">
-      <g transform="rotate(-90 66 66)" fill="none" stroke-width="14">
-        <circle cx="66" cy="66" r="54" stroke="#1a1a26" />
-        <circle cx="66" cy="66" r="54" stroke="#5eead4" stroke-dasharray="150 339" stroke-dashoffset="0" />
-        <circle cx="66" cy="66" r="54" stroke="#8b7cff" stroke-dasharray="110 339" stroke-dashoffset="-155" />
-        <circle cx="66" cy="66" r="54" stroke="#f0789a" stroke-dasharray="34 339" stroke-dashoffset="-270" />
-      </g>
-    </svg>
-    <div>
-      <span class="big-num">[N]</span>
-      <p class="muted">problems solved</p>
-    </div>
-  </div>
-  <ul class="legend">
-    <li><span class="swatch easy"></span>Easy <b>[N]</b></li>
-    <li><span class="swatch medium"></span>Medium <b>[N]</b></li>
-    <li><span class="swatch hard"></span>Hard <b>[N]</b></li>
-  </ul>
-</div>
+        <!-- HERO -->
         <div class="tile hero">
           <p class="status"><span class="dot"></span>open to work · Kerala, India</p>
           <div>
             <h1>I build <em>agentic RAG</em> systems and ship them.</h1>
-            <p class="pitch">Write your one-line pitch here.</p>
+            <p class="pitch">TODO: write your one-line pitch here (what you build, with what, and for whom).</p>
           </div>
           <div class="actions">
             <a href="projects.html" class="btn primary">See all projects</a>
-            <a href="#" class="btn ghost">Download CV</a>
+            <a href="assets/Rijin_Shaji_CV.pdf" class="btn ghost">Download CV</a>
           </div>
         </div>
 
+        <!-- PHOTO -->
         <div class="tile photo">
-          <div class="photo-box">[ YOUR PHOTO ]</div>
+          <div class="photo-box">
+            <span>YOUR PHOTO</span>
+            <img src="assets/photo.jpg" alt="Portrait of Rijin Shaji" onerror="this.remove()" />
+          </div>
           <div>
             <strong>Rijin Shaji</strong>
             <p>AI Engineer · Kerala, India</p>
           </div>
+        </div>
+
+        <!-- GITHUB ACTIVITY -->
+        <div class="tile activity">
+          <div class="tile-head">
+            <h3>GitHub activity</h3>
+            <span class="tag" id="gh-tag">loading…</span>
+          </div>
+          <div id="heatmap" class="heatmap" role="img" aria-label="GitHub contribution heatmap"></div>
+          <div class="stats">
+            <span><b id="gh-total">–</b> contributions this year</span>
+            <span><b id="gh-repos">–</b> public repos</span>
+            <span><b id="gh-streak">–</b> day streak</span>
+          </div>
+        </div>
+
+        <!-- LEETCODE -->
+        <div class="tile leetcode">
+          <div class="tile-head">
+            <h3>LeetCode</h3>
+            <span class="tag" id="lc-tag">loading…</span>
+          </div>
+          <div class="donut-row">
+            <svg width="132" height="132" viewBox="0 0 132 132" aria-hidden="true">
+              <g transform="rotate(-90 66 66)" fill="none" stroke-width="14">
+                <circle cx="66" cy="66" r="54" stroke="#1a1a26" />
+                <circle id="arc-easy" cx="66" cy="66" r="54" stroke="#5eead4" stroke-dasharray="0 339" />
+                <circle id="arc-medium" cx="66" cy="66" r="54" stroke="#8b7cff" stroke-dasharray="0 339" />
+                <circle id="arc-hard" cx="66" cy="66" r="54" stroke="#f0789a" stroke-dasharray="0 339" />
+              </g>
+            </svg>
+            <div>
+              <span class="big-num" id="lc-total">–</span>
+              <p class="muted">problems solved</p>
+            </div>
+          </div>
+          <ul class="legend">
+            <li><span class="swatch easy"></span>Easy <b id="lc-easy">–</b></li>
+            <li><span class="swatch medium"></span>Medium <b id="lc-medium">–</b></li>
+            <li><span class="swatch hard"></span>Hard <b id="lc-hard">–</b></li>
+          </ul>
+          <p class="muted">Streak <b id="lc-streak">–</b> days</p>
+        </div>
+
+        <!-- FLAGSHIP PROJECTS -->
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">flagship work</span>
+            <h2>Systems I've shipped</h2>
+          </div>
+          <a href="projects.html" class="btn ghost">View all projects →</a>
+        </div>
+        <div id="flagship" class="flagship"></div>
+
+        <!-- STACK -->
+        <div class="tile stack">
+          <div class="tile-head"><h3>Stack</h3></div>
+
+          <span class="group-label">LLMs and agents</span>
+          <div class="chips" data-tech="langchain,langgraph,groq,claude,google-adk"></div>
+
+          <span class="group-label">Retrieval</span>
+          <div class="chips" data-tech="faiss,sentence-transformers"></div>
+
+          <span class="group-label">Backend and cloud</span>
+          <div class="chips" data-tech="python,fastapi,docker,mysql,vertex-ai,sagemaker"></div>
+        </div>
+
+        <!-- LATEST PUSHES -->
+        <div class="tile pushes">
+          <div class="tile-head">
+            <h3>Latest pushes</h3>
+            <span class="tag">auto-synced</span>
+          </div>
+          <ul id="pushes" class="push-list"></ul>
+          <p class="muted">Repos with the <code>portfolio</code> topic appear here on their own.</p>
+        </div>
+
+        <!-- PATH -->
+        <div class="tile path">
+          <div class="tile-head"><h3>Path</h3></div>
+          <div class="step"><span class="when">2019–2023</span><strong>B.Tech, Robotics and Automation</strong><span class="where">Jain University</span></div>
+          <div class="step"><span class="when">2023–2024</span><strong>Robotics and Automation Engineer</strong><span class="where">Pacific Weld Systems</span></div>
+          <div class="step"><span class="when">2025–now</span><strong>GenAI Engineer</strong><span class="where">Coderzon</span></div>
+        </div>
+
+        <!-- CONTACT -->
+        <div id="contact" class="tile contact">
+          <h2>Hiring for an AI role? <em>Let's talk.</em></h2>
+          <p class="pitch">I reply fast. Send a role, a problem or a half-formed idea.</p>
+          <div class="actions">
+            <a href="mailto:your.email@example.com" class="btn primary">your.email@example.com</a>
+            <a href="https://www.linkedin.com/in/rijin-shaji-ai/" class="btn ghost" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/Rijin-shaji" class="btn ghost" target="_blank" rel="noopener">GitHub</a>
+          </div>
+          <span class="copy">© 2026 Rijin Shaji</span>
         </div>
 
       </section>
