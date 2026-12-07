@@ -2,7 +2,7 @@
   "sample": false,
   "total": 700,
   "repos": 23,
-  "streak": 1,
+  "streak": 0,
   "days": [
     {
       "date": "2026-03-08",
@@ -1371,6 +1371,11 @@
     },
     {
       "date": "2026-12-06",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-07",
       "count": 0,
       "level": 0
     }
